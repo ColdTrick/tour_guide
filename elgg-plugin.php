@@ -7,7 +7,7 @@ if (is_dir(__DIR__ . '/vendor')) {
 
 return [
 	'plugin' => [
-		'version' => '8.0.1',
+		'version' => '8.0.2',
 	],
 	'settings' => [
 		'finish_early' => 0,
